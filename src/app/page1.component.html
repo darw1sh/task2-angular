@@ -1,0 +1,9 @@
+<div>
+  <h2>Page 1</h2>
+  <div>Current items:</div>
+  <ul>
+    <li *ngFor="let item of items">{{ item }}</li>
+  </ul>
+  <input [(ngModel)]="inputValue" placeholder="Enter new item" />
+  <button (click)="add()">Add</button>
+</div>
